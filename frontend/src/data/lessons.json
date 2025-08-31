@@ -1,0 +1,581 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Introduction to C Programming",
+      "description": "Learn the basics of C programming language and understand its importance in business applications.",
+      "estimatedTime": 20,
+      "difficulty": "Beginner",
+      "code": "#include <stdio.h>\n\nint main() {\n    printf(\"Hello, Business World!\\n\");\n    printf(\"Welcome to C Programming\\n\");\n    return 0;\n}",
+      "explanation": [
+        "#include <stdio.h> - Includes the standard input/output library",
+        "int main() - Defines the main function, entry point of the program",
+        "printf(\"Hello, Business World!\\n\") - Prints text to console with newline",
+        "return 0 - Indicates successful program completion"
+      ],
+      "assignment": "Modify the program to print your name and business major.",
+      "quiz": [
+        {
+          "question": "What is the purpose of #include <stdio.h>?",
+          "options": [
+            "To include standard input/output functions",
+            "To define the main function",
+            "To return a value",
+            "To print text"
+          ],
+          "answer": "To include standard input/output functions"
+        },
+        {
+          "question": "What does \\n represent in printf?",
+          "options": [
+            "New line",
+            "Tab space",
+            "Backslash",
+            "Quote mark"
+          ],
+          "answer": "New line"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Variables and Data Types",
+      "description": "Understand different data types and variable declaration using business examples.",
+      "estimatedTime": 25,
+      "difficulty": "Beginner",
+      "code": "#include <stdio.h>\n\nint main() {\n    int revenue = 50000;\n    float profit_margin = 0.25;\n    char company_grade = 'A';\n    double total_assets = 1000000.50;\n    \n    printf(\"Revenue: $%d\\n\", revenue);\n    printf(\"Profit Margin: %.2f%%\\n\", profit_margin * 100);\n    printf(\"Company Grade: %c\\n\", company_grade);\n    printf(\"Total Assets: $%.2f\\n\", total_assets);\n    \n    return 0;\n}",
+      "explanation": [
+        "int revenue = 50000 - Declares integer variable for revenue",
+        "float profit_margin = 0.25 - Declares float for decimal percentage",
+        "char company_grade = 'A' - Declares character variable",
+        "double total_assets = 1000000.50 - Declares double for large decimal numbers",
+        "printf with format specifiers: %d (int), %.2f (float with 2 decimal places), %c (char)"
+      ],
+      "assignment": "Create variables for employee salary, years of service, and performance rating. Calculate and display annual bonus.",
+      "quiz": [
+        {
+          "question": "Which data type is best for storing currency values?",
+          "options": [
+            "int",
+            "float",
+            "double",
+            "char"
+          ],
+          "answer": "double"
+        },
+        {
+          "question": "What is the size of int data type in C?",
+          "options": [
+            "1 byte",
+            "2 bytes",
+            "4 bytes",
+            "8 bytes"
+          ],
+          "answer": "4 bytes"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Operators and Expressions",
+      "description": "Learn arithmetic, relational, and logical operators with business calculations.",
+      "estimatedTime": 30,
+      "difficulty": "Beginner",
+      "code": "#include <stdio.h>\n\nint main() {\n    int sales = 10000;\n    int cost = 6000;\n    int profit = sales - cost;\n    float profit_percentage = (float)profit / sales * 100;\n    \n    printf(\"Sales: $%d\\n\", sales);\n    printf(\"Cost: $%d\\n\", cost);\n    printf(\"Profit: $%d\\n\", profit);\n    printf(\"Profit Percentage: %.2f%%\\n\", profit_percentage);\n    \n    // Relational operators\n    if (profit > 0) {\n        printf(\"Business is profitable\\n\");\n    }\n    \n    // Logical operators\n    if (sales > 5000 && profit > 2000) {\n        printf(\"High sales and good profit\\n\");\n    }\n    \n    return 0;\n}",
+      "explanation": [
+        "int profit = sales - cost - Arithmetic subtraction operator",
+        "float profit_percentage = (float)profit / sales * 100 - Type casting and arithmetic operations",
+        "if (profit > 0) - Relational operator > for comparison",
+        "if (sales > 5000 && profit > 2000) - Logical AND operator",
+        "(float)profit - Type casting int to float for accurate division"
+      ],
+      "assignment": "Calculate compound interest using P(1+r)^n formula. Take principal, rate, and time as variables.",
+      "quiz": [
+        {
+          "question": "What does the && operator do?",
+          "options": [
+            "Addition",
+            "Logical AND",
+            "Bitwise AND",
+            "Assignment"
+          ],
+          "answer": "Logical AND"
+        },
+        {
+          "question": "Which operator has highest precedence?",
+          "options": [
+            "+",
+            "*",
+            "=",
+            "=="
+          ],
+          "answer": "*"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Control Structures - If-Else",
+      "description": "Learn decision making with if-else statements using business logic examples.",
+      "estimatedTime": 25,
+      "difficulty": "Beginner",
+      "code": "#include <stdio.h>\n\nint main() {\n    int sales = 15000;\n    int target = 12000;\n    \n    if (sales >= target) {\n        printf(\"Target achieved! Bonus: $500\\n\");\n        if (sales > target * 1.2) {\n            printf(\"Exceeded target by 20%%! Extra bonus: $200\\n\");\n        }\n    } else {\n        printf(\"Target not met. Need: $%d more\\n\", target - sales);\n        if (sales < target * 0.8) {\n            printf(\"Warning: Performance below 80%% of target\\n\");\n        }\n    }\n    \n    return 0;\n}",
+      "explanation": [
+        "if (sales >= target) - Checks if sales meet or exceed target",
+        "printf(\"Target achieved! Bonus: $500\\n\") - Executed if condition is true",
+        "if (sales > target * 1.2) - Nested if for additional bonus condition",
+        "else - Executed if the main condition is false",
+        "printf(\"Target not met...\") - Shows how much more is needed"
+      ],
+      "assignment": "Create a grading system for employees based on performance score (0-100). Assign grades A, B, C, D, or F.",
+      "quiz": [
+        {
+          "question": "What happens when sales = 15000 and target = 12000?",
+          "options": [
+            "Target achieved message only",
+            "Target achieved + extra bonus message",
+            "Target not met message",
+            "Error message"
+          ],
+          "answer": "Target achieved + extra bonus message"
+        },
+        {
+          "question": "Which operator is used for 'greater than or equal to'?",
+          "options": [
+            ">",
+            ">=",
+            "<=",
+            "=="
+          ],
+          "answer": ">="
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Switch Statement",
+      "description": "Master switch statements for multiple choice decisions in business applications.",
+      "estimatedTime": 20,
+      "difficulty": "Beginner",
+      "code": "#include <stdio.h>\n\nint main() {\n    int department = 2;\n    \n    switch (department) {\n        case 1:\n            printf(\"Human Resources\\n\");\n            printf(\"Employee management and recruitment\\n\");\n            break;\n        case 2:\n            printf(\"Finance\\n\");\n            printf(\"Accounting and financial planning\\n\");\n            break;\n        case 3:\n            printf(\"Marketing\\n\");\n            printf(\"Sales and promotion\\n\");\n            break;\n        case 4:\n            printf(\"Operations\\n\");\n            printf(\"Daily business operations\\n\");\n            break;\n        default:\n            printf(\"Unknown department\\n\");\n            break;\n    }\n    \n    return 0;\n}",
+      "explanation": [
+        "switch (department) - Evaluates the value of department variable",
+        "case 1: - Matches when department equals 1",
+        "printf statements - Execute when case matches",
+        "break; - Exits the switch statement",
+        "default: - Executes when no case matches"
+      ],
+      "assignment": "Create a switch statement for customer service levels (Bronze, Silver, Gold, Platinum) with different discount rates.",
+      "quiz": [
+        {
+          "question": "What happens if you forget to use break in a case?",
+          "options": [
+            "Program stops",
+            "Next case executes automatically",
+            "Error occurs",
+            "Nothing happens"
+          ],
+          "answer": "Next case executes automatically"
+        },
+        {
+          "question": "Which statement is optional in switch?",
+          "options": [
+            "switch",
+            "case",
+            "default",
+            "break"
+          ],
+          "answer": "default"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Loops - For Loop",
+      "description": "Master for loops with business calculation examples.",
+      "estimatedTime": 30,
+      "difficulty": "Beginner",
+      "code": "#include <stdio.h>\n\nint main() {\n    int monthlySales[12] = {5000, 6000, 7000, 8000, 9000, 10000, 11000, 12000, 13000, 14000, 15000, 16000};\n    int totalSales = 0;\n    int highestMonth = 0;\n    int lowestMonth = 0;\n    \n    // Calculate total and find extremes\n    for (int i = 0; i < 12; i++) {\n        totalSales += monthlySales[i];\n        \n        if (monthlySales[i] > monthlySales[highestMonth]) {\n            highestMonth = i;\n        }\n        if (monthlySales[i] < monthlySales[lowestMonth]) {\n            lowestMonth = i;\n        }\n    }\n    \n    printf(\"Total annual sales: $%d\\n\", totalSales);\n    printf(\"Average monthly sales: $%d\\n\", totalSales / 12);\n    printf(\"Highest sales month: %d ($%d)\\n\", highestMonth + 1, monthlySales[highestMonth]);\n    printf(\"Lowest sales month: %d ($%d)\\n\", lowestMonth + 1, monthlySales[lowestMonth]);\n    \n    return 0;\n}",
+      "explanation": [
+        "int monthlySales[12] = {...} - Array declaration with initial values",
+        "for (int i = 0; i < 12; i++) - Loop from 0 to 11 (12 months)",
+        "totalSales += monthlySales[i] - Accumulate total sales",
+        "if (monthlySales[i] > monthlySales[highestMonth]) - Find highest month",
+        "totalSales / 12 - Calculate average monthly sales"
+      ],
+      "assignment": "Create a loop to calculate compound interest for 10 years. Display year, principal, interest, and new balance each year.",
+      "quiz": [
+        {
+          "question": "How many times does the loop execute?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "answer": "12"
+        },
+        {
+          "question": "What does i++ do?",
+          "options": [
+            "Adds 1 to i",
+            "Subtracts 1 from i",
+            "Multiplies i by 2",
+            "Divides i by 2"
+          ],
+          "answer": "Adds 1 to i"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "While and Do-While Loops",
+      "description": "Learn while and do-while loops for business process control.",
+      "estimatedTime": 25,
+      "difficulty": "Beginner",
+      "code": "#include <stdio.h>\n\nint main() {\n    int customerCount = 0;\n    int totalRevenue = 0;\n    int purchase;\n    \n    printf(\"Enter customer purchases (0 to stop):\\n\");\n    \n    // While loop - continues until condition becomes false\n    while (1) {\n        printf(\"Customer %d purchase: $\", customerCount + 1);\n        scanf(\"%d\", &purchase);\n        \n        if (purchase == 0) {\n            break;\n        }\n        \n        totalRevenue += purchase;\n        customerCount++;\n    }\n    \n    // Do-while loop - executes at least once\n    int attempts = 0;\n    do {\n        attempts++;\n        printf(\"Processing payment... Attempt %d\\n\", attempts);\n    } while (attempts < 3);\n    \n    printf(\"Total customers: %d\\n\", customerCount);\n    printf(\"Total revenue: $%d\\n\", totalRevenue);\n    printf(\"Average purchase: $%.2f\\n\", (float)totalRevenue / customerCount);\n    \n    return 0;\n}",
+      "explanation": [
+        "while (1) - Infinite loop that runs until break is encountered",
+        "scanf(\"%d\", &purchase) - Reads integer input from user",
+        "if (purchase == 0) break; - Exit condition for the loop",
+        "do { ... } while (attempts < 3) - Executes at least once, then checks condition",
+        "break; - Immediately exits the current loop"
+      ],
+      "assignment": "Create a program that asks for employee IDs until 0 is entered. Calculate average salary and find highest/lowest.",
+      "quiz": [
+        {
+          "question": "What is the difference between while and do-while?",
+          "options": [
+            "No difference",
+            "While checks condition first, do-while executes first",
+            "Do-while is faster",
+            "While can't use break"
+          ],
+          "answer": "While checks condition first, do-while executes first"
+        },
+        {
+          "question": "What does break statement do?",
+          "options": [
+            "Stops the program",
+            "Exits the current loop",
+            "Skips to next iteration",
+            "Continues the loop"
+          ],
+          "answer": "Exits the current loop"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Functions",
+      "description": "Learn function creation and usage for business calculations.",
+      "estimatedTime": 35,
+      "difficulty": "Intermediate",
+      "code": "#include <stdio.h>\n\n// Function declaration\nfloat calculateProfit(float revenue, float cost);\nfloat calculateTax(float income, float rate);\nvoid displayReport(float profit, float tax, float netIncome);\n\nint main() {\n    float revenue, cost, income, taxRate;\n    \n    printf(\"Enter revenue: $\");\n    scanf(\"%f\", &revenue);\n    printf(\"Enter cost: $\");\n    scanf(\"%f\", &cost);\n    printf(\"Enter tax rate (%%): \");\n    scanf(\"%f\", &taxRate);\n    \n    float profit = calculateProfit(revenue, cost);\n    float tax = calculateTax(profit, taxRate / 100);\n    float netIncome = profit - tax;\n    \n    displayReport(profit, tax, netIncome);\n    \n    return 0;\n}\n\n// Function definition - calculates profit\nfloat calculateProfit(float revenue, float cost) {\n    return revenue - cost;\n}\n\n// Function definition - calculates tax\nfloat calculateTax(float income, float rate) {\n    return income * rate;\n}\n\n// Function definition - displays report\nvoid displayReport(float profit, float tax, float netIncome) {\n    printf(\"\\n=== BUSINESS REPORT ===\\n\");\n    printf(\"Gross Profit: $%.2f\\n\", profit);\n    printf(\"Tax Amount: $%.2f\\n\", tax);\n    printf(\"Net Income: $%.2f\\n\", netIncome);\n}",
+      "explanation": [
+        "float calculateProfit(float revenue, float cost) - Function declaration with parameters",
+        "return revenue - cost; - Returns calculated value to calling function",
+        "float profit = calculateProfit(revenue, cost); - Function call and assignment",
+        "void displayReport(...) - Function that doesn't return a value",
+        "Function parameters are passed by value in C"
+      ],
+      "assignment": "Create functions to calculate: 1) Employee bonus based on performance, 2) Discount based on purchase amount, 3) Shipping cost based on weight.",
+      "quiz": [
+        {
+          "question": "What does 'void' mean in function declaration?",
+          "options": [
+            "Function returns nothing",
+            "Function has no parameters",
+            "Function is empty",
+            "Function is invalid"
+          ],
+          "answer": "Function returns nothing"
+        },
+        {
+          "question": "How are parameters passed in C functions?",
+          "options": [
+            "By reference",
+            "By value",
+            "By pointer",
+            "By name"
+          ],
+          "answer": "By value"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Arrays",
+      "description": "Master array manipulation for business data management.",
+      "estimatedTime": 30,
+      "difficulty": "Intermediate",
+      "code": "#include <stdio.h>\n\nint main() {\n    // Array declaration and initialization\n    int sales[5] = {1000, 1500, 2000, 1800, 2200};\n    float prices[5] = {10.50, 15.75, 20.00, 18.25, 22.50};\n    char products[5][20] = {\"Laptop\", \"Mouse\", \"Keyboard\", \"Monitor\", \"Speaker\"};\n    \n    int totalSales = 0;\n    float totalRevenue = 0.0;\n    \n    printf(\"Product Sales Report\\n\");\n    printf(\"==================\\n\");\n    \n    // Process arrays using loops\n    for (int i = 0; i < 5; i++) {\n        printf(\"%s: %d units @ $%.2f = $%.2f\\n\", \n               products[i], sales[i], prices[i], sales[i] * prices[i]);\n        \n        totalSales += sales[i];\n        totalRevenue += sales[i] * prices[i];\n    }\n    \n    printf(\"\\nTotal units sold: %d\\n\", totalSales);\n    printf(\"Total revenue: $%.2f\\n\", totalRevenue);\n    printf(\"Average price: $%.2f\\n\", totalRevenue / totalSales);\n    \n    // Find best selling product\n    int maxIndex = 0;\n    for (int i = 1; i < 5; i++) {\n        if (sales[i] > sales[maxIndex]) {\n            maxIndex = i;\n        }\n    }\n    printf(\"Best selling product: %s (%d units)\\n\", products[maxIndex], sales[maxIndex]);\n    \n    return 0;\n}",
+      "explanation": [
+        "int sales[5] = {...} - Integer array with 5 elements",
+        "char products[5][20] - 2D character array (5 products, max 20 characters each)",
+        "for (int i = 0; i < 5; i++) - Loop through array elements",
+        "totalSales += sales[i] - Accumulate values from array",
+        "if (sales[i] > sales[maxIndex]) - Find maximum value in array"
+      ],
+      "assignment": "Create arrays for: 1) Employee salaries, 2) Years of service, 3) Performance ratings. Calculate average salary and find employees eligible for promotion.",
+      "quiz": [
+        {
+          "question": "What is the index of the first element in an array?",
+          "options": [
+            "0",
+            "1",
+            "-1",
+            "First"
+          ],
+          "answer": "0"
+        },
+        {
+          "question": "How do you declare a 2D array?",
+          "options": [
+            "int array[5,5]",
+            "int array[5][5]",
+            "int array[5;5]",
+            "int array[5:5]"
+          ],
+          "answer": "int array[5][5]"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Strings",
+      "description": "Learn string manipulation for business applications.",
+      "estimatedTime": 25,
+      "difficulty": "Intermediate",
+      "code": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    char companyName[50] = \"TechCorp Solutions\";\n    char department[30] = \"Finance\";\n    char employeeName[50];\n    \n    printf(\"Company: %s\\n\", companyName);\n    printf(\"Department: %s\\n\", department);\n    \n    // String length\n    printf(\"Company name length: %lu characters\\n\", strlen(companyName));\n    \n    // String concatenation\n    strcat(department, \" Department\");\n    printf(\"Full department: %s\\n\", department);\n    \n    // String comparison\n    if (strcmp(companyName, \"TechCorp Solutions\") == 0) {\n        printf(\"Company name matches\\n\");\n    }\n    \n    // String copy\n    strcpy(employeeName, \"John Smith\");\n    printf(\"Employee: %s\\n\", employeeName);\n    \n    // String search\n    char *found = strstr(companyName, \"Corp\");\n    if (found) {\n        printf(\"'Corp' found at position: %ld\\n\", found - companyName);\n    }\n    \n    // Convert to uppercase\n    for (int i = 0; employeeName[i] != '\\0'; i++) {\n        if (employeeName[i] >= 'a' && employeeName[i] <= 'z') {\n            employeeName[i] = employeeName[i] - 32;\n        }\n    }\n    printf(\"Employee name in uppercase: %s\\n\", employeeName);\n    \n    return 0;\n}",
+      "explanation": [
+        "#include <string.h> - Header for string functions",
+        "char companyName[50] - Character array declaration",
+        "strlen(companyName) - Returns length of string",
+        "strcat(department, \" Department\") - Appends second string to first",
+        "strcmp(str1, str2) - Compares strings, returns 0 if equal",
+        "strcpy(dest, src) - Copies source string to destination"
+      ],
+      "assignment": "Create a program that takes customer names and validates them (no numbers, proper length). Count vowels and consonants in each name.",
+      "quiz": [
+        {
+          "question": "What does strlen() function return?",
+          "options": [
+            "String content",
+            "String length",
+            "String address",
+            "String size in bytes"
+          ],
+          "answer": "String length"
+        },
+        {
+          "question": "What does strcmp() return when strings are equal?",
+          "options": [
+            "1",
+            "0",
+            "-1",
+            "True"
+          ],
+          "answer": "0"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Pointers",
+      "description": "Understand pointers for dynamic memory management and efficient data handling.",
+      "estimatedTime": 40,
+      "difficulty": "Advanced",
+      "code": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    int revenue = 50000;\n    int *ptr_revenue = &revenue;\n    \n    printf(\"Revenue value: $%d\\n\", revenue);\n    printf(\"Revenue address: %p\\n\", (void*)&revenue);\n    printf(\"Pointer value: %p\\n\", (void*)ptr_revenue);\n    printf(\"Value through pointer: $%d\\n\", *ptr_revenue);\n    \n    // Modify value through pointer\n    *ptr_revenue = 60000;\n    printf(\"New revenue: $%d\\n\", revenue);\n    \n    // Dynamic memory allocation\n    int *monthly_sales = (int*)malloc(12 * sizeof(int));\n    if (monthly_sales == NULL) {\n        printf(\"Memory allocation failed\\n\");\n        return 1;\n    }\n    \n    // Initialize array through pointer\n    for (int i = 0; i < 12; i++) {\n        monthly_sales[i] = (i + 1) * 1000;\n    }\n    \n    // Calculate total using pointer arithmetic\n    int total = 0;\n    for (int i = 0; i < 12; i++) {\n        total += *(monthly_sales + i);\n    }\n    \n    printf(\"Total annual sales: $%d\\n\", total);\n    \n    // Free allocated memory\n    free(monthly_sales);\n    \n    return 0;\n}",
+      "explanation": [
+        "int *ptr_revenue = &revenue; - Declares pointer and assigns address of revenue",
+        "&revenue - Address-of operator, gets memory address of variable",
+        "*ptr_revenue - Dereference operator, gets value at address",
+        "malloc(12 * sizeof(int)) - Allocates memory for 12 integers",
+        "*(monthly_sales + i) - Pointer arithmetic to access array elements",
+        "free(monthly_sales) - Releases allocated memory to prevent leaks"
+      ],
+      "assignment": "Create a program that uses pointers to manage a dynamic array of employee records. Include functions to add, remove, and search employees.",
+      "quiz": [
+        {
+          "question": "What does & operator do?",
+          "options": [
+            "Logical AND",
+            "Bitwise AND",
+            "Address of variable",
+            "Reference to variable"
+          ],
+          "answer": "Address of variable"
+        },
+        {
+          "question": "What does * operator do when used with pointers?",
+          "options": [
+            "Multiplication",
+            "Dereference",
+            "Pointer declaration",
+            "Address assignment"
+          ],
+          "answer": "Dereference"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "File Handling",
+      "description": "Learn file operations for business data persistence and reporting.",
+      "estimatedTime": 35,
+      "difficulty": "Intermediate",
+      "code": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    FILE *file;\n    char filename[50] = \"business_data.txt\";\n    \n    // Write data to file\n    file = fopen(filename, \"w\");\n    if (file == NULL) {\n        printf(\"Error opening file for writing\\n\");\n        return 1;\n    }\n    \n    fprintf(file, \"Company: TechCorp Solutions\\n\");\n    fprintf(file, \"Revenue: $50000\\n\");\n    fprintf(file, \"Expenses: $30000\\n\");\n    fprintf(file, \"Profit: $20000\\n\");\n    \n    fclose(file);\n    printf(\"Data written to %s successfully\\n\", filename);\n    \n    // Read data from file\n    file = fopen(filename, \"r\");\n    if (file == NULL) {\n        printf(\"Error opening file for reading\\n\");\n        return 1;\n    }\n    \n    char line[100];\n    printf(\"\\nReading from file:\\n\");\n    printf(\"================\\n\");\n    \n    while (fgets(line, sizeof(line), file) != NULL) {\n        printf(\"%s\", line);\n    }\n    \n    fclose(file);\n    \n    // Append data to existing file\n    file = fopen(filename, \"a\");\n    if (file != NULL) {\n        fprintf(file, \"Date: %s\\n\", \"2024-01-15\");\n        fprintf(file, \"Status: Active\\n\");\n        fclose(file);\n        printf(\"\\nData appended successfully\\n\");\n    }\n    \n    return 0;\n}",
+      "explanation": [
+        "FILE *file; - File pointer declaration",
+        "fopen(filename, \"w\") - Opens file for writing (creates if doesn't exist)",
+        "fprintf(file, ...) - Writes formatted data to file",
+        "fclose(file) - Closes file and saves changes",
+        "fopen(filename, \"r\") - Opens file for reading",
+        "fgets(line, sizeof(line), file) - Reads line from file",
+        "fopen(filename, \"a\") - Opens file for appending"
+      ],
+      "assignment": "Create a program that maintains an employee database in a file. Include functions to add new employees, update existing records, and generate reports.",
+      "quiz": [
+        {
+          "question": "What mode opens a file for writing and creates it if it doesn't exist?",
+          "options": [
+            "\"r\"",
+            "\"w\"",
+            "\"a\"",
+            "\"x\""
+          ],
+          "answer": "\"w\""
+        },
+        {
+          "question": "What function is used to close a file?",
+          "options": [
+            "fclose()",
+            "close()",
+            "end()",
+            "stop()"
+          ],
+          "answer": "fclose()"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Structures and Unions",
+      "description": "Master structures for organizing business data and unions for memory efficiency.",
+      "estimatedTime": 30,
+      "difficulty": "Intermediate",
+      "code": "#include <stdio.h>\n#include <string.h>\n\n// Structure definition\nstruct Employee {\n    int id;\n    char name[50];\n    char department[30];\n    float salary;\n    int years;\n};\n\n// Union for different data types\nunion Data {\n    int integer;\n    float floating;\n    char string[20];\n};\n\nint main() {\n    // Structure array\n    struct Employee employees[3] = {\n        {101, \"John Smith\", \"Finance\", 50000.0, 5},\n        {102, \"Jane Doe\", \"Marketing\", 55000.0, 3},\n        {103, \"Bob Johnson\", \"IT\", 60000.0, 7}\n    };\n    \n    printf(\"Employee Database\\n\");\n    printf(\"================\\n\");\n    \n    // Process structure array\n    float totalSalary = 0;\n    for (int i = 0; i < 3; i++) {\n        printf(\"ID: %d, Name: %s, Dept: %s, Salary: $%.2f, Years: %d\\n\",\n               employees[i].id, employees[i].name, employees[i].department,\n               employees[i].salary, employees[i].years);\n        \n        totalSalary += employees[i].salary;\n    }\n    \n    printf(\"\\nAverage salary: $%.2f\\n\", totalSalary / 3);\n    \n    // Union usage\n    union Data data;\n    \n    data.integer = 100;\n    printf(\"\\nUnion integer value: %d\\n\", data.integer);\n    \n    data.floating = 100.5;\n    printf(\"Union float value: %.2f\\n\", data.floating);\n    \n    strcpy(data.string, \"Hello\");\n    printf(\"Union string value: %s\\n\", data.string);\n    \n    return 0;\n}",
+      "explanation": [
+        "struct Employee {...} - Defines structure with multiple data types",
+        "struct Employee employees[3] - Array of structure variables",
+        "employees[i].id - Access structure member using dot operator",
+        "union Data {...} - Union shares memory space for different types",
+        "union can hold only one value at a time, saving memory",
+        "strcpy(data.string, \"Hello\") - Copy string to union member"
+      ],
+      "assignment": "Create structures for: 1) Product inventory (ID, name, price, quantity, category), 2) Customer orders (order ID, customer info, products, total).",
+      "quiz": [
+        {
+          "question": "How do you access a structure member?",
+          "options": [
+            "Using -> operator",
+            "Using . operator",
+            "Using * operator",
+            "Using & operator"
+          ],
+          "answer": "Using . operator"
+        },
+        {
+          "question": "What is the main advantage of unions?",
+          "options": [
+            "Multiple values at once",
+            "Memory efficiency",
+            "Type safety",
+            "Faster access"
+          ],
+          "answer": "Memory efficiency"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Error Handling",
+      "description": "Learn error handling techniques for robust business applications.",
+      "estimatedTime": 25,
+      "difficulty": "Intermediate",
+      "code": "#include <stdio.h>\n#include <stdlib.h>\n#include <errno.h>\n#include <string.h>\n\nint main() {\n    FILE *file;\n    int number;\n    char input[50];\n    \n    // File error handling\n    file = fopen(\"nonexistent.txt\", \"r\");\n    if (file == NULL) {\n        printf(\"Error opening file: %s\\n\", strerror(errno));\n        perror(\"File error\");\n    }\n    \n    // Input validation\n    printf(\"Enter a positive number: \");\n    if (fgets(input, sizeof(input), stdin) != NULL) {\n        if (sscanf(input, \"%d\", &number) == 1) {\n            if (number > 0) {\n                printf(\"Valid number: %d\\n\", number);\n            } else {\n                printf(\"Error: Number must be positive\\n\");\n            }\n        } else {\n            printf(\"Error: Invalid input format\\n\");\n        }\n    } else {\n        printf(\"Error reading input\\n\");\n    }\n    \n    // Division by zero check\n    int dividend = 100;\n    int divisor;\n    \n    printf(\"Enter divisor: \");\n    if (fgets(input, sizeof(input), stdin) != NULL) {\n        if (sscanf(input, \"%d\", &divisor) == 1) {\n            if (divisor != 0) {\n                float result = (float)dividend / divisor;\n                printf(\"Result: %.2f\\n\", result);\n            } else {\n                printf(\"Error: Division by zero not allowed\\n\");\n            }\n        } else {\n            printf(\"Error: Invalid divisor\\n\");\n        }\n    }\n    \n    // Memory allocation error handling\n    int *array = (int*)malloc(1000000000 * sizeof(int));\n    if (array == NULL) {\n        printf(\"Error: Memory allocation failed\\n\");\n        perror(\"Memory error\");\n    } else {\n        free(array);\n        printf(\"Memory allocated and freed successfully\\n\");\n    }\n    \n    return 0;\n}",
+      "explanation": [
+        "#include <errno.h> - Header for error numbers",
+        "strerror(errno) - Converts error number to readable message",
+        "perror(\"File error\") - Prints error message with custom prefix",
+        "sscanf(input, \"%d\", &number) - Safely converts string to integer",
+        "if (divisor != 0) - Check for division by zero before operation",
+        "if (array == NULL) - Check if memory allocation succeeded"
+      ],
+      "assignment": "Create a robust program that handles file operations, user input validation, and mathematical operations with comprehensive error checking.",
+      "quiz": [
+        {
+          "question": "What does perror() function do?",
+          "options": [
+            "Prints error message",
+            "Returns error number",
+            "Clears error flag",
+            "Handles exceptions"
+          ],
+          "answer": "Prints error message"
+        },
+        {
+          "question": "What should you check before division?",
+          "options": [
+            "If dividend is positive",
+            "If divisor is not zero",
+            "If result is valid",
+            "If numbers are integers"
+          ],
+          "answer": "If divisor is not zero"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Standard Headers and Libraries",
+      "description": "Explore essential C libraries for business applications.",
+      "estimatedTime": 30,
+      "difficulty": "Intermediate",
+      "code": "#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n#include <math.h>\n#include <time.h>\n#include <ctype.h>\n\nint main() {\n    // Math library functions\n    double principal = 10000.0;\n    double rate = 0.05;\n    int years = 10;\n    \n    double compound_interest = principal * pow(1 + rate, years) - principal;\n    double final_amount = principal + compound_interest;\n    \n    printf(\"Compound Interest Calculation\\n\");\n    printf(\"============================\\n\");\n    printf(\"Principal: $%.2f\\n\", principal);\n    printf(\"Rate: %.1f%%\\n\", rate * 100);\n    printf(\"Years: %d\\n\", years);\n    printf(\"Interest: $%.2f\\n\", compound_interest);\n    printf(\"Final Amount: $%.2f\\n\", final_amount);\n    \n    // String library functions\n    char company_name[100] = \"  techcorp solutions  \";\n    printf(\"\\nOriginal: '%s'\\n\", company_name);\n    \n    // Remove leading/trailing spaces\n    char *trimmed = company_name;\n    while (isspace(*trimmed)) trimmed++;\n    \n    char *end = trimmed + strlen(trimmed) - 1;\n    while (end > trimmed && isspace(*end)) end--;\n    *(end + 1) = '\\0';\n    \n    printf(\"Trimmed: '%s'\\n\", trimmed);\n    \n    // Convert to uppercase\n    for (int i = 0; trimmed[i]; i++) {\n        trimmed[i] = toupper(trimmed[i]);\n    }\n    printf(\"Uppercase: '%s'\\n\", trimmed);\n    \n    // Time library functions\n    time_t now = time(NULL);\n    struct tm *local_time = localtime(&now);\n    \n    printf(\"\\nCurrent Date: %02d/%02d/%04d\\n\",\n           local_time->tm_mday, local_time->tm_mon + 1, local_time->tm_year + 1900);\n    printf(\"Current Time: %02d:%02d:%02d\\n\",\n           local_time->tm_hour, local_time->tm_min, local_time->tm_sec);\n    \n    // Random number generation\n    srand(time(NULL));\n    printf(\"\\nRandom numbers (1-100):\\n\");\n    for (int i = 0; i < 5; i++) {\n        printf(\"%d \", rand() % 100 + 1);\n    }\n    printf(\"\\n\");\n    \n    return 0;\n}",
+      "explanation": [
+        "#include <math.h> - Mathematical functions like pow(), sqrt(), sin()",
+        "pow(1 + rate, years) - Calculates (1 + rate) raised to power of years",
+        "#include <ctype.h> - Character type functions like isspace(), toupper()",
+        "isspace(*trimmed) - Checks if character is whitespace",
+        "toupper(trimmed[i]) - Converts character to uppercase",
+        "#include <time.h> - Time functions for date/time operations",
+        "srand(time(NULL)) - Seeds random number generator with current time"
+      ],
+      "assignment": "Create a comprehensive business calculator using math functions, implement a date validation system, and build a random password generator.",
+      "quiz": [
+        {
+          "question": "What function calculates power in math library?",
+          "options": [
+            "power()",
+            "pow()",
+            "exp()",
+            "sqrt()"
+          ],
+          "answer": "pow()"
+        },
+        {
+          "question": "What does srand() function do?",
+          "options": [
+            "Generates random numbers",
+            "Seeds random number generator",
+            "Returns random seed",
+            "Stops random generation"
+          ],
+          "answer": "Seeds random number generator"
+        }
+      ]
+    }
+  ]
+}
